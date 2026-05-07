@@ -1,0 +1,15 @@
+Qwen/Qwen2.5-1.5B-Instruct
+BAAI/bge-large-en-v1.5
+openskyml/wikipedia
+
+export HF_ENDPOINT=https://hf-mirror.com
+hf download Qwen/Qwen2.5-1.5B-Instruct --local-dir Qwen2.5-1.5B-Instruct
+hf download BAAI/bge-large-en-v1.5 --local-dir bge-large-en-v1.5
+# hf download openskyml/wikipedia --repo-type dataset --local-dir wikipedia
+wikipedia 从以下下载：
+https://www.kaggle.com/datasets/nbroad/wiki-20220301-en?resource=download
+
+再从本地传到服务器：
+scp -r "E:\学习文件\研究生课程\AI前沿模型与算法\实验二 - LLM RAG （my work）\bge-large-en-v1.5" root@connect.westd.seetacloud.com:/wyf/bge-large-en-v1.5
+scp -r "E:\学习文件\研究生课程\AI前沿模型与算法\实验二 - LLM RAG （my work）\Qwen2.5-1.5B-Instruct" root@connect.westd.seetacloud.com:/wyf/Qwen2.5-1.5B-Instruct
+scp -r "E:\学习文件\研究生课程\AI前沿模型与算法\实验二 - LLM RAG （my work）\wikipedia" root@connect.westd.seetacloud.com:/wyf/wikipedia
